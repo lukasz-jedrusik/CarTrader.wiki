@@ -1,6 +1,7 @@
 - Workflow service should persistent data relation Carid|CamundaProcessId instead Cars service? That isn't bussines domain of Cars, rather of Workflow
-- `StartProcessCommandHandler` in Workflow service should save items in db `CarId|CamundaProcessId|TaskId`?
+- `StartProcessCommandHandler` in Workflow service should save items in db `CarId|CamundaProcessId|TaskId` after conplete task?
+- TaskId should be returned from CamundaService before conplete action
 
 - CompleteTask for Register Car task should be in service Cars `POST /cars/{carId}/register`
-- That action shuold call `CompleteRegisterCarCommand` or `RegisterCarCommand`, handler should publish message to WorkflowService `{carId, processId, taskId}`
-- Question if should I save `CamundaProcessId` and `CamundaTaskId` in Cars service or Workflow service if in Workflow Service how assign these values?
+- That action shuold call `CompleteRegisterCarCommand` or `RegisterCarCommand`, handler should publish message to WorkflowService `{carId}`
+- Question if should I save `CamundaProcessId` and `CamundaTaskId` in Cars service or Workflow service if in Workflow Service how assign these values? Probably not!
