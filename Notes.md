@@ -1,1 +1,1 @@
-test
+- CompleteTask for Register Car task should be in service Cars `POST /cars/{carId}/register`
