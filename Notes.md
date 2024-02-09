@@ -1,3 +1,10 @@
+# 2024.02.09
+- Create entity to save completedTask `CamundaProcessId|CamundaTaskId|UserId|Time`
+- Change primiary key in CarProcess as `CamundaProcessId`
+- Create service Task in Camunda to set ParkingPlace
+
+
+# 2024.02.06
 - Workflow service should persistent data relation Carid|CamundaProcessId instead Cars service? That isn't bussines domain of Cars, rather of Workflow
 - `StartProcessCommandHandler` in Workflow service should save items in db `CarId|CamundaProcessId|TaskId` after conplete task?
 - TaskId should be returned from CamundaService before conplete action
