@@ -1,3 +1,6 @@
+# 2024.03.21
+- In Workflow service camunda handler, afrer pushing message to send notification and completing this service task, I should get current task from camunda and push message to rabbitmq with queue name as TaskName. Aproprieate service should recieve message from rabbitmq. For example Diagnostic service should subscribe message from DiagnosticQueue
+
 # 2024.02.09
 - Create entity to save completedTask `CamundaProcessId|CamundaTaskId|UserId|Time`
 - Change primiary key in CarProcess as `CamundaProcessId`
